@@ -21,10 +21,10 @@
   },
   "homepage": "https://github.com/LambdaSchool/node-server-testing#readme",
   "devDependencies": {
-    "jest": "^24.9.0",
+    "jest": "^30.2.0",
     "supertest": "^4.0.2"
   },
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.0"
   }
 }
